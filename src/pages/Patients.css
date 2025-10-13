@@ -1,0 +1,102 @@
+.patients-page {
+  background-color: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.06);
+}
+
+.patients-page h2 {
+  margin-bottom: 20px;
+  font-size: 22px;
+  color: #2f3542;
+}
+
+.patients-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.patients-table th,
+.patients-table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.patients-table th {
+  background-color: #f1f2f6;
+  color: #2f3542;
+  font-weight: 600;
+}
+
+.patients-table td {
+  color: #2f3542;
+}
+
+.status {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.status.active {
+  background-color: #d1f7c4;
+  color: #2f8f20;
+}
+
+.status.in-treatment {
+  background-color: #ffeaa7;
+  color: #bfa000;
+}
+
+.status.recovered {
+  background-color: #cfd9ff;
+  color: #2c3e90;
+}
+.controls {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  gap: 20px;
+}
+
+.controls input,
+.controls select {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  flex: 1;
+}
+.add-btn {
+  margin-bottom: 20px;
+  padding: 10px 16px;
+  font-size: 16px;
+  border: none;
+  background-color: #3742fa;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.table-responsive {
+  overflow-x: auto; /* allows horizontal scroll on small screens */
+}
+
+.patients-table {
+  width: 100%; /* full width */
+  border-collapse: collapse;
+}
+
+.patients-table th, .patients-table td {
+  padding: 10px;
+  text-align: left;
+}
+
+@media (max-width: 768px) {
+  .patients-table th, .patients-table td {
+    padding: 8px;
+    font-size: 14px;
+  }
+}
+

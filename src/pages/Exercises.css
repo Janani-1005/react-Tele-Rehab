@@ -1,0 +1,38 @@
+.exercises-page {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.06);
+}
+
+.exercise-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.exercise-table th,
+.exercise-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #ddd;
+}
+
+.exercise-table th {
+  background: #f1f2f6;
+}
+
+.ex-status {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.ex-status.done {
+  background-color: #d4f5d4;
+  color: #2e8b57;
+}
+
+.ex-status.pending {
+  background-color: #fce3e3;
+  color: #d90429;
+}
