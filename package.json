@@ -1,14 +1,14 @@
 {
   "name": "vite-project",
-  "homepage": "https://your-username.github.io/your-repo-name",
-   "private": true,
+  "homepage": "https://Janani-1005.github.io/Tele-Rehab",
+  "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-     "predeploy":"npm run build",
-     "deploy": "gh-pages -d dist",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist",
     "lint": "eslint .",
     "preview": "vite preview"
   },
