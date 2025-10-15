@@ -28,13 +28,10 @@ function App() {
             <Route path="/patient-login" element={<PatientLogin />} />
             <Route path="/patients" element={<Patients />} />
             <Route path="/therapists" element={<Therapists />} />
-            {/* Exercises for patient */}
             <Route path="/patient-exercises" element={<Exercises patient={currentPatient} />} />
-            {/* Exercises for therapist */}
             <Route path="/exercises" element={<Exercises />} />
             <Route path="/reports" element={<Reports />} />
             <Route path="/settings" element={<Settings />} />
-            {/* Redirect unknown routes to home */}
             <Route path="*" element={<Navigate to="/home" />} />
           </Routes>
         </div>

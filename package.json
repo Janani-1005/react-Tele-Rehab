@@ -1,7 +1,7 @@
 {
   "name": "vite-project",
-  "homepage": "https://Janani-1005.github.io/Tele-Rehab",
-  "private": true,
+  "homepage": "https://your-username.github.io/your-repo-name",
+   "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
